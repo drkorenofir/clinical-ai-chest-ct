@@ -6,7 +6,9 @@ A clinical AI system can perform well on the scans it accepts and still miss cas
 
 ## Explore the study
 
-Download the repository and open [index.html](index.html) in a browser. The demonstration runs locally without installation. Select either analysis to see which cases contribute to sensitivity. Each symbol in the chart represents one manually confirmed case.
+**[Open the interactive chest CT demo](https://drkorenofir.github.io/clinical-ai-chest-ct/)**
+
+Switch between the two analyses to see which cases count toward sensitivity. Each symbol represents one manually confirmed case. The demo runs in your browser without installation. For offline use, download the repository and open [index.html](index.html).
 
 | Analysis | Cases detected | Confirmed cases counted | Sensitivity | 95% confidence interval |
 |---|---:|---:|---:|---:|
